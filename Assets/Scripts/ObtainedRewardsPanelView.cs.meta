@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a2be4863acb39497ebd37e9a793853d5
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - coinIcon: {instanceID: 0}
+  - cashIcon: {instanceID: 0}
+  - pointsIcon: {instanceID: 0}
+  - chestIcon: {instanceID: 0}
+  - itemIcon: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

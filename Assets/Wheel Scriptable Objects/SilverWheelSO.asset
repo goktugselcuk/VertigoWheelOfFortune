@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6351728f6175745cc896c049e54d8651, type: 3}
+  m_Name: SilverWheelSO
+  m_EditorClassIdentifier: 
+  wheelType: 1
+  slices:
+  - kind: 0
+    rewardType: 0
+    amount: 5
+  - kind: 0
+    rewardType: 1
+    amount: 900
+  - kind: 0
+    rewardType: 2
+    amount: 1
+  - kind: 0
+    rewardType: 3
+    amount: 1
+  - kind: 0
+    rewardType: 4
+    amount: 4
+  - kind: 0
+    rewardType: 0
+    amount: 8
+  - kind: 0
+    rewardType: 1
+    amount: 500
+  - kind: 0
+    rewardType: 4
+    amount: 2
+  wheelSprite: {fileID: 21300000, guid: f06fd0dbfb23a48bdbd346ecc8708f5f, type: 3}
+  indicatorSprite: {fileID: 21300000, guid: edbec638d3de341648878b77c70054ed, type: 3}
